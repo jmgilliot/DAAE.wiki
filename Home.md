@@ -1,5 +1,5 @@
 Welcome to the DAAE wiki!
 
-# Ethique des données appliquées à l'éducation
+# [[Ethique des données appliquées à l'éducation]|introEthique]
 
-# Tutorial R
+# [[Tutorial R|tutoR]]
