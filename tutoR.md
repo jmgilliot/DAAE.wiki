@@ -28,4 +28,36 @@ Entrez l’instruction suivante, puis sélectionnez-là et appuyer sur exécuter
 > Pensez à créer un nouveau script.
 
 ***
+> Pour importer un dataset manquant, il est toujours possible de l'importer avec le bouton de l'environnement, ou directement avec une commande ressemblant à `mesDiamants <- read.csv(url("https://github.com/tidyverse/ggplot2/raw/master/data-raw/diamonds.csv"))`
 
+# Classification : méthode des k plus proches voisins (KNN)
+
+-	Lisez en premier lieu la documentation disponible dans R sur la méthode KNN.
+-	Créer de préférence un nouveau script « knn.R ».
+-	Tester ensuite les instructions ci-après une à une.
+-	Un exemple de test est fourni, avant de lancer le test pensez à situer avant ce point dans le graphique. 
+
+    ?mtcars
+    attach(mtcars)
+    
+    library(lattice)
+    
+    ##create a model to classify the number of cylinders according to weight and mpg
+      # see documentation on xyplot
+      # groups = grouping variable, distinguish different groups by varying graphical parameters like color and line type
+      # pch, cex  =  points characteristics
+      # auto.key = automatically produce a suitable legend in conjunction with a grouping variable
+    
+    ?with # for documentation
+    with(mtcars, xyplot(wt~mpg, groups = cyl, auto.key = TRUE, pch=20, cex=3))
+    
+    # for knn, we need to get the library class
+    library(class)
+    ?knn
+    
+    train <- cbind(mpg,wt) # data frame for training
+    test <- c(26,2.2) # test data
+    
+    knn(train, test, cl=cyl, k=2, prob = T)
+    #prob = proportion of votes for the winning class (value 1 means there is 100% of votes for that class)
+    
