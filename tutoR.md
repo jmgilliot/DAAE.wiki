@@ -35,7 +35,8 @@ Entrez l’instruction suivante, puis sélectionnez-là et appuyer sur exécuter
 -	Lisez en premier lieu la documentation disponible dans R sur la méthode KNN.
 -	Créer de préférence un nouveau script « knn.R ».
 -	Tester ensuite les instructions ci-après une à une.
--	Un exemple de test est fourni, avant de lancer le test pensez à situer avant ce point dans le graphique. 
+
+Un exemple de test est fourni, avant de lancer le test pensez à situer avant ce point dans le graphique. 
 
     ?mtcars
     attach(mtcars)
