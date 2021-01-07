@@ -40,21 +40,46 @@ Entrez l’instruction suivante, puis sélectionnez-là et appuyer sur exécuter
 ## Création d’objets 
 Presque tout ce que l’on veut faire dans R passe par des objets :
 * Un objet de donnée, qui représente une collection de données qu’on veut utiliser ensemble. Cela peut être :  
-+ L’ensemble d’un data set (jeu de données)
-+ Le résultat d’un calcul
-+ Une sous-partie d’un data set ayant des caractéristiques spécifiques 
+   * L’ensemble d’un data set (jeu de données)
+   * Le résultat d’un calcul
+   * Une sous-partie d’un data set ayant des caractéristiques spécifiques 
 
 * Un objet peut avoir plusieurs propriétés/classes qui déterminent ce que l’on peut faire avec les données.
-+ Exemple d’une classe d’objets classique : « data.frame ». La plupart des fonctions R utilisent cette classe. 
-+ Similaire à un fichier Excel, utilise des colonnes pour les variables et des lignes pour les observations 
+  * Exemple d’une classe d’objets classique : « data.frame ». La plupart des fonctions R utilisent cette classe. 
+  * Similaire à un fichier Excel, utilise des colonnes pour les variables et des lignes pour les observations 
 
 * Un objet de classe, probablement le plus simple, est le vecteur (vector ->). C’est une collection de valeurs d’une même classe.
-+ Si on ajoute une dimension temporelle à un vecteur on obtient la classe times series data (ts) 
-+ Pour assigner une valeur à un objet, on utilise le symbole flèche dans les deux sens `->`, `<-`, le signe `=`, ou encore la fonction `assign()`  
-+ Pour former un vecteur on utilise la fonction générique « c() »
+  * Si on ajoute une dimension temporelle à un vecteur on obtient la classe times series data (ts) 
+  * Pour assigner une valeur à un objet, on utilise le symbole flèche dans les deux sens `->`, `<-`, le signe `=`, ou encore la fonction `assign()`  
+  * Pour former un vecteur on utilise la fonction générique `c()`
+
+Créez un premier objet, et observer ce que vous obtenez dans l’onglet « Environnement » :
+
+     x <- c(4,5,6)  
+     c(2,5.3, 6) -> y 
+     assign('x', c(4,5,6))
+     x  # pour afficher la valeur de x dans la console
+
+Autres fonctions :
+     
+     # lister l’ensemble des objets créés 
+     ls() 
+     # ou encore :
+     objects()
+     # supprimer des objets déjà créés
+     rm('x')
+
+Traitement sur les vecteurs, observez à chaque fois ce que retournent ces instructions 
+
+    X = c(y,5,y)
+    sum(X)
+    sqrt(X)
+    X[1]
+    newObject<- X< 5 ; newObject
 
 ***
 > Pour importer un dataset manquant, il est toujours possible de l'importer avec le bouton de l'environnement, ou directement avec une commande ressemblant à `mesDiamants <- read.csv(url("https://github.com/tidyverse/ggplot2/raw/master/data-raw/diamonds.csv"))`
+
 
 # Classification : méthode des k plus proches voisins (KNN)
 
