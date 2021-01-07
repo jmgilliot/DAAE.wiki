@@ -1,13 +1,15 @@
 
+***
+
 # Installation de R
-Plusieurs options 
-* site officiel
+
 L’installation de l’environnement R se fait en deux étapes : 
 -	Tout d'abord, installer le langage R, repérer la version appropriée au système d’exploitation utilisé : https://cran.rstudio.com/ 
 -	Installer l’environnement de développement et de compilation R , RStudio, repérer la bonne version pour son système d’exploitation, installer la version « Free » :  https://rstudio.com/products/rstudio/download/#download 
-* Via Anaconda
 
-## Utiliser des fonctions complémentaires 
+Il est aussi possible de passer par l'environnement Anaconda
+
+## Utilisation de librairies
 Lors de l’utilisation de RStudio, on sera toujours amené à installer des packages pour pouvoir exploiter les différentes fonctionnalités d’analyse statistiques et de production de graphiques.   
 > Pour installer un nouveau package, il faut cliquer sur « Tools /Install packages » ou bien, si le cas se présente, il suffit de cliquer sur le message (warning) qui s’affiche en haut de l’éditeur, invitant à installer le package manquant qui vient d’être appelé dans le programme.
 
