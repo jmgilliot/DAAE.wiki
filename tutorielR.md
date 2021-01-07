@@ -18,16 +18,40 @@ De nombreuses informations sont disponibles en ligne - un premier point d'entré
 
 De nombreux tutoriaux existent sur le web, vous trouverez dans la page [[tutos R sur le web |tutosRWeb]] des liens qui ont plus à vos enseignants ou à vos collègues. 
 
-# Premiers pas sur R 
+# Premiers pas avec R 
 Faire ici copie d'écran ou aller voir la [CheatSheet de l'environnement RStudio (IDE)](https://support.rstudio.com/hc/en-us/categories/200035113-Documentation)
 
-> L’éditeur de code peut être utilisé comme calculateur. Créer un nouveau fichier « R script » et nommez le « basics.R », sauvegarder. De manière générale, pour chaque nouvel exercice, il sera plus pratique de créer un script spécifique. 
+> L’éditeur de code peut être utilisé comme calculateur. Créer un nouveau fichier « R script » et nommez le « basics.R », sauvegarder. De manière générale, pour chaque nouvelle section de ce tutoriel, il sera plus pratique de créer un script spécifique. 
  
 Entrez l’instruction suivante, puis sélectionnez-là et appuyer sur exécuter « run » :
  
-    4+4+5
+   `4+4+5` 
 
-> Pensez à créer un nouveau script.
+> Vous remarquerez que vous pouvez aussi utiliser la console comme calculateur. Entrez l’instruction de calcul précédente et appuyez sur la touche « Entrée » du clavier. 
+
+> Saisir du code dans la console n’est pas intéressant. On saisira du code dans l’éditeur de code et on utilisera la console pour appeler le code (ex. appel de fonctions avec arguments).  
+
+> Les opérateurs arithmétiques sont les mêmes que pour la plupart des langages de programmation : 
+
+`+ - / * ^`
+
+> Mettre des espaces dans les instructions ne change pas leur sens, mais attention, R est sensible à la casse (caractères majuscules/minuscules).  
+
+## Création d’objets 
+Presque tout ce que l’on veut faire dans R passe par des objets :
+* Un objet de donnée, qui représente une collection de données qu’on veut utiliser ensemble. Cela peut être :  
++ L’ensemble d’un data set (jeu de données)
++ Le résultat d’un calcul
++ Une sous-partie d’un data set ayant des caractéristiques spécifiques 
+
+* Un objet peut avoir plusieurs propriétés/classes qui déterminent ce que l’on peut faire avec les données.
++ Exemple d’une classe d’objets classique : « data.frame ». La plupart des fonctions R utilisent cette classe. 
++ Similaire à un fichier Excel, utilise des colonnes pour les variables et des lignes pour les observations 
+
+* Un objet de classe, probablement le plus simple, est le vecteur (vector ->). C’est une collection de valeurs d’une même classe.
++ Si on ajoute une dimension temporelle à un vecteur on obtient la classe times series data (ts) 
++ Pour assigner une valeur à un objet, on utilise le symbole flèche dans les deux sens `->`, `<-`, le signe `=`, ou encore la fonction `assign()`  
++ Pour former un vecteur on utilise la fonction générique « c() »
 
 ***
 > Pour importer un dataset manquant, il est toujours possible de l'importer avec le bouton de l'environnement, ou directement avec une commande ressemblant à `mesDiamants <- read.csv(url("https://github.com/tidyverse/ggplot2/raw/master/data-raw/diamonds.csv"))`
