@@ -19,9 +19,9 @@ De nombreuses informations sont disponibles en ligne - un premier point d'entré
 De nombreux tutoriaux existent sur le web, vous trouverez dans la page [[tutos R sur le web |tutosRWeb]] des liens qui ont plus à vos enseignants ou à vos collègues. 
 
 # Premiers pas avec R 
-Faire ici copie d'écran ou aller voir la [CheatSheet de l'environnement RStudio (IDE)](https://support.rstudio.com/hc/en-us/categories/200035113-Documentation)
+??? Faire ici copie d'écran ou aller voir la [CheatSheet de l'environnement RStudio (IDE)](https://support.rstudio.com/hc/en-us/categories/200035113-Documentation)
 
-> L’éditeur de code peut être utilisé comme calculateur. Créer un nouveau fichier « R script » et nommez le « basics.R », sauvegarder. De manière générale, pour chaque nouvelle section de ce tutoriel, il sera plus pratique de créer un script spécifique. 
+L’éditeur de code peut être utilisé comme calculateur. Créer un nouveau fichier « R script » et nommez le « basics.R », sauvegarder. De manière générale, pour chaque nouvelle section de ce tutoriel, il sera plus pratique de créer un script spécifique. 
  
 Entrez l’instruction suivante, puis sélectionnez-là et appuyer sur exécuter « run » :
  
@@ -29,9 +29,9 @@ Entrez l’instruction suivante, puis sélectionnez-là et appuyer sur exécuter
 
 > Vous remarquerez que vous pouvez aussi utiliser la console comme calculateur. Entrez l’instruction de calcul précédente et appuyez sur la touche « Entrée » du clavier. 
 
-> Saisir du code dans la console n’est pas intéressant. On saisira du code dans l’éditeur de code et on utilisera la console pour appeler le code (ex. appel de fonctions avec arguments).  
+Saisir du code dans la console n’est pas intéressant. On saisira du code dans l’éditeur de code et on utilisera la console pour appeler le code (ex. appel de fonctions avec arguments).  
 
-> Les opérateurs arithmétiques sont les mêmes que pour la plupart des langages de programmation : 
+Les opérateurs arithmétiques sont les mêmes que pour la plupart des langages de programmation : 
 
 `+ - / * ^`
 
